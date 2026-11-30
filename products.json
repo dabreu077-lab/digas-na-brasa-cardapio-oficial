@@ -3,7 +3,7 @@
     "id": 0,
     "name": "COSTELA DA DIGAS",
     "description": "Brioche, costela desfiada, queijo coalho, cebola dourada e maionese de alho assado.",
-    "price": 28.9,
+    "price": 22.9,
     "category": "Lanches",
     "image": "images/digas_foto_00.jpg"
   },
@@ -11,7 +11,7 @@
     "id": 1,
     "name": "MATA-FOME CREMOSO",
     "description": "Pão brioche, hambúrguer suculento, cream cheese, ovo, bacon crocante, salsicha, calabresa, milho, batata palha e picles.",
-    "price": 26.9,
+    "price": 19.9,
     "category": "Lanches",
     "image": "images/digas_foto_01.jpg"
   },
@@ -19,7 +19,7 @@
     "id": 2,
     "name": "BRASA COMPLETO",
     "description": "Pão tostado, hambúrguer suculento, frango desfiado, muçarela, ovo, bacon, calabresa, batata palha, alface, tomate e molho especial da casa.",
-    "price": 29.9,
+    "price": 22.9,
     "category": "Lanches",
     "image": "images/digas_foto_02.jpg"
   },
@@ -27,7 +27,7 @@
     "id": 3,
     "name": "ESPECIAL DA CASA",
     "description": "Brioche, hambúrguer, queijo coalho, cebola e barbecue levemente picante.",
-    "price": 27.9,
+    "price": 19.9,
     "category": "Lanches",
     "image": "images/digas_foto_03.jpg"
   },
@@ -35,7 +35,7 @@
     "id": 4,
     "name": "CHURRASCO NO PÃO",
     "description": "Pão francês, churrasco fatiado, muçarela e vinagrete escorrido. Maionese de alho opcional.",
-    "price": 24.9,
+    "price": 18.9,
     "category": "Lanches",
     "image": "images/digas_foto_04.jpg"
   },
@@ -43,7 +43,7 @@
     "id": 25,
     "name": "BRASA BURGER",
     "description": "Pão tostado, hambúrguer, muçarela, alface, tomate e molho da casa.",
-    "price": 19.9,
+    "price": 14.9,
     "category": "Lanches",
     "image": "images/digas_foto_25.jpg"
   },
@@ -51,7 +51,7 @@
     "id": 26,
     "name": "DUPLO NA BRASA",
     "description": "Brioche, dois hambúrgueres, muçarela, bacon, cebola dourada e molho da casa.",
-    "price": 34.9,
+    "price": 24.9,
     "category": "Lanches",
     "image": "images/digas_foto_26.jpg"
   },
@@ -59,7 +59,7 @@
     "id": 27,
     "name": "COMBO MATA-FOME",
     "description": "1 Mata-Fome Cremoso + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
-    "price": 42.9,
+    "price": 27.9,
     "category": "Combos",
     "image": "images/digas_foto_27.jpg"
   },
@@ -67,7 +67,7 @@
     "id": 28,
     "name": "COMBO COSTELA",
     "description": "1 Costela da Digas + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
-    "price": 44.9,
+    "price": 29.9,
     "category": "Combos",
     "image": "images/digas_foto_28.jpg"
   },
@@ -75,7 +75,7 @@
     "id": 29,
     "name": "COMBO DUPLA",
     "description": "2 Mata-Fome Cremosos + 1 porção de batata frita + 2 refrigerantes lata. Informe os sabores nas observações.",
-    "price": 74.9,
+    "price": 49.9,
     "category": "Combos",
     "image": "images/digas_foto_29.jpg"
   },
@@ -83,7 +83,7 @@
     "id": 30,
     "name": "HAMBÚRGUER EXTRA",
     "description": "Uma unidade. Informe nas observações em qual lanche adicionar.",
-    "price": 6,
+    "price": 5.0,
     "category": "Adicionais",
     "image": "images/digas_foto_30.jpg"
   },
@@ -91,7 +91,7 @@
     "id": 31,
     "name": "BACON EXTRA",
     "description": "Informe nas observações em qual lanche adicionar.",
-    "price": 4,
+    "price": 3.0,
     "category": "Adicionais",
     "image": "images/digas_foto_31.jpg"
   },
@@ -99,7 +99,7 @@
     "id": 32,
     "name": "CALABRESA EXTRA",
     "description": "Informe nas observações em qual lanche adicionar.",
-    "price": 4,
+    "price": 3.0,
     "category": "Adicionais",
     "image": "images/digas_foto_32.jpg"
   },
@@ -114,7 +114,7 @@
   {
     "name": "BACON NA BRASA",
     "description": "Pão, hambúrguer, queijo e bacon crocante.",
-    "price": 15,
+    "price": 12.0,
     "category": "Lanches",
     "image": "images/digas_foto_34.jpg",
     "id": 34
@@ -122,7 +122,7 @@
   {
     "name": "BACON EGG",
     "description": "Pão, hambúrguer, queijo, bacon e ovo.",
-    "price": 18,
+    "price": 14.9,
     "category": "Lanches",
     "image": "images/digas_foto_35.jpg",
     "id": 35
@@ -130,7 +130,7 @@
   {
     "name": "FRANGO NA BRASA",
     "description": "Pão, frango desfiado temperado, queijo e molho da casa.",
-    "price": 15,
+    "price": 12.0,
     "category": "Lanches",
     "image": "images/digas_foto_36.jpg",
     "id": 36
@@ -139,7 +139,7 @@
     "id": 13,
     "name": "BATATA FRITA",
     "description": "Porção de batata frita.",
-    "price": 14.9,
+    "price": 9.0,
     "category": "Acompanhamentos",
     "image": "images/digas_foto_13.jpg"
   },
@@ -147,7 +147,7 @@
     "id": 14,
     "name": "BATATA COM QUEIJO E BACON",
     "description": "Batata frita com cobertura de queijo e bacon.",
-    "price": 21.9,
+    "price": 18.9,
     "category": "Acompanhamentos",
     "image": "images/digas_foto_14.jpg"
   },
@@ -155,7 +155,7 @@
     "id": 20,
     "name": "REFRIGERANTE LATA",
     "description": "350 ml. Consulte os sabores disponíveis.",
-    "price": 6,
+    "price": 5.0,
     "category": "Bebidas",
     "image": "images/digas_foto_20.jpg"
   },
@@ -163,7 +163,7 @@
     "id": 21,
     "name": "REFRIGERANTE 2 LITROS",
     "description": "Consulte os sabores disponíveis.",
-    "price": 13,
+    "price": 15.0,
     "category": "Bebidas",
     "image": "images/digas_foto_21.jpg"
   },
@@ -171,7 +171,7 @@
     "id": 22,
     "name": "SUCO DE ABACAXI",
     "description": "Suco de polpa, 400 ml.",
-    "price": 7,
+    "price": 6.0,
     "category": "Bebidas",
     "image": "images/digas_foto_22.jpg"
   },
@@ -179,7 +179,7 @@
     "id": 23,
     "name": "SUCO DE GOIABA",
     "description": "Suco de polpa, 400 ml.",
-    "price": 7,
+    "price": 6.0,
     "category": "Bebidas",
     "image": "images/digas_foto_23.jpg"
   },
@@ -187,7 +187,7 @@
     "id": 24,
     "name": "SUCO DE MARACUJÁ",
     "description": "Suco de polpa, 400 ml.",
-    "price": 7,
+    "price": 6.0,
     "category": "Bebidas",
     "image": "images/digas_foto_24.jpg"
   }
