@@ -1,7 +1,7 @@
 [
   {
     "id": 0,
-    "name": "COSTELA DA DIGAS",
+    "name": "038 SIGNATURE",
     "description": "Brioche, costela desfiada, queijo coalho, cebola dourada e maionese de alho assado.",
     "price": 22.9,
     "category": "Lanches",
@@ -9,7 +9,7 @@
   },
   {
     "id": 1,
-    "name": "MATA-FOME CREMOSO",
+    "name": "O MONSTRO 038",
     "description": "Pão brioche, hambúrguer suculento, cream cheese, ovo, bacon crocante, salsicha, calabresa, milho, batata palha e picles.",
     "price": 19.9,
     "category": "Lanches",
@@ -17,7 +17,7 @@
   },
   {
     "id": 2,
-    "name": "BRASA COMPLETO",
+    "name": "038 SUPREMO",
     "description": "Pão tostado, hambúrguer suculento, frango desfiado, muçarela, ovo, bacon, calabresa, batata palha, alface, tomate e molho especial da casa.",
     "price": 22.9,
     "category": "Lanches",
@@ -25,7 +25,7 @@
   },
   {
     "id": 3,
-    "name": "ESPECIAL DA CASA",
+    "name": "038 ORIGINAL",
     "description": "Brioche, hambúrguer, queijo coalho, cebola e barbecue levemente picante.",
     "price": 19.9,
     "category": "Lanches",
@@ -33,7 +33,7 @@
   },
   {
     "id": 4,
-    "name": "CHURRASCO NO PÃO",
+    "name": "BRASA 038",
     "description": "Pão francês, churrasco fatiado, muçarela e vinagrete escorrido. Maionese de alho opcional.",
     "price": 18.9,
     "category": "Lanches",
@@ -41,7 +41,7 @@
   },
   {
     "id": 25,
-    "name": "BRASA BURGER",
+    "name": "038 BLACK",
     "description": "Pão tostado, hambúrguer, muçarela, alface, tomate e molho da casa.",
     "price": 14.9,
     "category": "Lanches",
@@ -49,7 +49,7 @@
   },
   {
     "id": 26,
-    "name": "DUPLO NA BRASA",
+    "name": "038 MAGNATA",
     "description": "Brioche, dois hambúrgueres, muçarela, bacon, cebola dourada e molho da casa.",
     "price": 24.9,
     "category": "Lanches",
@@ -57,24 +57,24 @@
   },
   {
     "id": 27,
-    "name": "COMBO MATA-FOME",
-    "description": "1 Mata-Fome Cremoso + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
+    "name": "COMBO MONSTRO 038",
+    "description": "1 O Monstro 038 + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
     "price": 27.9,
     "category": "Combos",
     "image": "images/digas_foto_27.jpg"
   },
   {
     "id": 28,
-    "name": "COMBO COSTELA",
-    "description": "1 Costela da Digas + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
+    "name": "COMBO SIGNATURE",
+    "description": "1 038 Signature + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
     "price": 29.9,
     "category": "Combos",
     "image": "images/digas_foto_28.jpg"
   },
   {
     "id": 29,
-    "name": "COMBO DUPLA",
-    "description": "2 Mata-Fome Cremosos + 1 porção de batata frita + 2 refrigerantes lata. Informe os sabores nas observações.",
+    "name": "COMBO MONSTRO EM DOBRO",
+    "description": "2 O Monstro 038 + 1 porção de batata frita + 2 refrigerantes lata. Informe os sabores nas observações.",
     "price": 49.9,
     "category": "Combos",
     "image": "images/digas_foto_29.jpg"
