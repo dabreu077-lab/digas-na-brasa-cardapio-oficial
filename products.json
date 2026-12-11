@@ -56,6 +56,62 @@
     "image": "images/digas_foto_26.jpg"
   },
   {
+    "id": 27,
+    "name": "COMBO MONSTRO 038",
+    "description": "1 O Monstro 038 + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
+    "price": 36.9,
+    "category": "Combos",
+    "image": "images/digas_foto_27.jpg"
+  },
+  {
+    "id": 28,
+    "name": "COMBO SIGNATURE",
+    "description": "1 038 Signature + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
+    "price": 38.9,
+    "category": "Combos",
+    "image": "images/digas_foto_28.jpg"
+  },
+  {
+    "id": 29,
+    "name": "COMBO MONSTRO EM DOBRO",
+    "description": "2 O Monstro 038 + 1 porção de batata frita + 2 refrigerantes lata. Informe os sabores nas observações.",
+    "price": 62.9,
+    "category": "Combos",
+    "image": "images/digas_foto_29.jpg"
+  },
+  {
+    "id": 30,
+    "name": "HAMBÚRGUER EXTRA",
+    "description": "Uma unidade. Informe nas observações em qual lanche adicionar.",
+    "price": 6,
+    "category": "Adicionais",
+    "image": "images/digas_foto_30.jpg"
+  },
+  {
+    "id": 31,
+    "name": "BACON EXTRA",
+    "description": "Informe nas observações em qual lanche adicionar.",
+    "price": 4,
+    "category": "Adicionais",
+    "image": "images/digas_foto_31.jpg"
+  },
+  {
+    "id": 32,
+    "name": "CALABRESA EXTRA",
+    "description": "Informe nas observações em qual lanche adicionar.",
+    "price": 4,
+    "category": "Adicionais",
+    "image": "images/digas_foto_32.jpg"
+  },
+  {
+    "id": 33,
+    "name": "SALSICHA EXTRA",
+    "description": "Uma unidade. Informe nas observações em qual lanche adicionar.",
+    "price": 3,
+    "category": "Adicionais",
+    "image": "images/digas_foto_33.jpg"
+  },
+  {
     "name": "BACON NA BRASA",
     "description": "Pão, hambúrguer, queijo e bacon crocante.",
     "price": 16.9,
@@ -78,5 +134,61 @@
     "category": "Lanches",
     "image": "images/digas_foto_36.jpg",
     "id": 36
+  },
+  {
+    "id": 13,
+    "name": "BATATA FRITA",
+    "description": "Porção de batata frita.",
+    "price": 10.9,
+    "category": "Acompanhamentos",
+    "image": "images/digas_foto_13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "BATATA COM QUEIJO E BACON",
+    "description": "Batata frita com cobertura de queijo e bacon.",
+    "price": 20.9,
+    "category": "Acompanhamentos",
+    "image": "images/digas_foto_14.jpg"
+  },
+  {
+    "id": 20,
+    "name": "REFRIGERANTE LATA",
+    "description": "350 ml. Consulte os sabores disponíveis.",
+    "price": 6,
+    "category": "Bebidas",
+    "image": "images/digas_foto_20.jpg"
+  },
+  {
+    "id": 21,
+    "name": "REFRIGERANTE 2 LITROS",
+    "description": "Consulte os sabores disponíveis.",
+    "price": 17.9,
+    "category": "Bebidas",
+    "image": "images/digas_foto_21.jpg"
+  },
+  {
+    "id": 22,
+    "name": "SUCO DE ABACAXI",
+    "description": "Suco de polpa, 400 ml.",
+    "price": 7.5,
+    "category": "Bebidas",
+    "image": "images/digas_foto_22.jpg"
+  },
+  {
+    "id": 23,
+    "name": "SUCO DE GOIABA",
+    "description": "Suco de polpa, 400 ml.",
+    "price": 7.5,
+    "category": "Bebidas",
+    "image": "images/digas_foto_23.jpg"
+  },
+  {
+    "id": 24,
+    "name": "SUCO DE MARACUJÁ",
+    "description": "Suco de polpa, 400 ml.",
+    "price": 7.5,
+    "category": "Bebidas",
+    "image": "images/digas_foto_24.jpg"
   }
 ]
