@@ -19,7 +19,7 @@
     "id": 2,
     "name": "038 SUPREMO",
     "description": "Pão tostado, hambúrguer suculento, frango desfiado, muçarela, ovo, bacon, calabresa, batata palha, alface, tomate e molho especial da casa.",
-    "price": 26.9,
+    "price": 25.9,
     "category": "Lanches",
     "image": "images/digas_foto_02.jpg"
   },
@@ -27,7 +27,7 @@
     "id": 3,
     "name": "038 ORIGINAL",
     "description": "Brioche, hambúrguer, queijo coalho, cebola e barbecue levemente picante.",
-    "price": 23.9,
+    "price": 22.9,
     "category": "Lanches",
     "image": "images/digas_foto_03.jpg"
   },
@@ -35,7 +35,7 @@
     "id": 4,
     "name": "BRASA 038",
     "description": "Pão francês, churrasco fatiado, muçarela e vinagrete escorrido. Maionese de alho opcional.",
-    "price": 22.9,
+    "price": 21.9,
     "category": "Lanches",
     "image": "images/digas_foto_04.jpg"
   },
@@ -51,7 +51,7 @@
     "id": 26,
     "name": "038 MAGNATA",
     "description": "Brioche, dois hambúrgueres, muçarela, bacon, cebola dourada e molho da casa.",
-    "price": 29.9,
+    "price": 28.9,
     "category": "Lanches",
     "image": "images/digas_foto_26.jpg"
   },
@@ -122,7 +122,7 @@
   {
     "name": "BACON EGG",
     "description": "Pão, hambúrguer, queijo, bacon e ovo.",
-    "price": 19.9,
+    "price": 18.9,
     "category": "Lanches",
     "image": "images/digas_foto_35.jpg",
     "id": 35
