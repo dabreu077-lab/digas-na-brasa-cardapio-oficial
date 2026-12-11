@@ -137,9 +137,39 @@ border-radius:8px;font-weight:bold}
 
 <script>
 let products=[],cart={},category="Todos";
+const CART_STORAGE_KEY = "038_na_brasa_cart_v1";
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+
+function salvarCarrinho(){
+ try{
+  localStorage.setItem(CART_STORAGE_KEY,JSON.stringify(cart));
+ }catch(e){
+  console.warn("Não foi possível salvar o carrinho.",e);
+ }
+}
+
+function restaurarCarrinho(){
+ try{
+  const salvo=JSON.parse(localStorage.getItem(CART_STORAGE_KEY)||"{}");
+  if(!salvo||typeof salvo!=="object"||Array.isArray(salvo))return;
+
+  const ids=new Set(products.map(p=>String(p.id)));
+
+  for(const [id,quantidade] of Object.entries(salvo)){
+   const qtd=Number(quantidade);
+
+   if(ids.has(id)&&Number.isSafeInteger(qtd)&&qtd>0&&qtd<=99){
+    cart[id]=qtd;
+   }
+  }
+ }catch(e){
+  cart={};
+  console.warn("Não foi possível recuperar o carrinho.",e);
+ }
+}
 async function init(){
  products=await (await fetch("./products.json?v="+Date.now(),{cache:"no-store"})).json();
+ restaurarCarrinho();
  const cats=["Todos",...new Set(products.map(p=>p.category))];
  document.getElementById("categories").innerHTML=cats.map(c=>
  `<button class="${c==="Todos"?"active":""}" onclick="filter('${c}',this)">${c}</button>`).join("");
@@ -163,11 +193,16 @@ function render(){
  </div></article>`).join("");
  update();
 }
-function add(id){cart[id]=(cart[id]||0)+1;render()}
+function add(id){
+ cart[id]=(cart[id]||0)+1;
+ salvarCarrinho();
+ render();
+}
 function removeOne(id){
  if(!cart[id]) return;
  if(cart[id]<=1) delete cart[id];
  else cart[id]--;
+ salvarCarrinho();
  render();
 }
 function update(){
