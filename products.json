@@ -33,11 +33,19 @@
   },
   {
     "id": 4,
-    "name": "BRASA 038",
-    "description": "Pão francês, churrasco fatiado, muçarela e vinagrete escorrido. Maionese de alho opcional.",
-    "price": 21.9,
+    "name": "038 EXPLOSION",
+    "description": "Pão brioche, hambúrguer artesanal, presunto grelhado, muçarela, cheddar cremoso, bacon crocante, cebola caramelizada e barbecue especial 038.",
+    "price": 23.9,
     "category": "Lanches",
-    "image": "images/digas_foto_04.jpg"
+    "image": "images/038_explosion.webp"
+  },
+  {
+    "id": 37,
+    "name": "038 BRUTUS",
+    "description": "Pão brioche tostado, hambúrguer artesanal, presunto grelhado, muçarela derretida, cheddar cremoso, bacon crocante, cebola caramelizada e molho especial 038.",
+    "price": 24.9,
+    "category": "Lanches",
+    "image": "images/038_brutus.webp"
   },
   {
     "id": 25,
