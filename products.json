@@ -2,7 +2,7 @@
   {
     "id": 0,
     "name": "038 SIGNATURE",
-    "description": "Brioche, costela desfiada, queijo coalho, cebola dourada e maionese de alho assado.",
+    "description": "Brioche macio, costela desfiada e suculenta, queijo coalho grelhado, cebola dourada e maionese de alho assado. Finalizado com nosso molho especial da casa.",
     "price": 22.9,
     "category": "Lanches",
     "image": "images/digas_foto_00.jpg"
@@ -10,7 +10,7 @@
   {
     "id": 1,
     "name": "O MONSTRO 038",
-    "description": "Pão brioche, hambúrguer suculento, cream cheese, ovo, bacon crocante, salsicha, calabresa, milho, batata palha e presunto.",
+    "description": "Pão brioche, hambúrguer suculento, cream cheese cremoso, ovo, bacon crocante, salsicha, calabresa, milho, batata palha e presunto. Tudo acompanhado do nosso molho especial da casa.",
     "price": 23.9,
     "category": "Lanches",
     "image": "images/digas_foto_01.jpg"
@@ -18,7 +18,7 @@
   {
     "id": 2,
     "name": "038 SUPREMO",
-    "description": "Pão tostado, hambúrguer suculento, frango desfiado, muçarela, ovo, bacon, calabresa, batata palha, alface, tomate e molho especial da casa.",
+    "description": "Pão tostado, hambúrguer suculento, frango desfiado, muçarela derretida, ovo, bacon, calabresa, batata palha, alface fresca e tomate. Finalizado com nosso molho especial da casa.",
     "price": 25.9,
     "category": "Lanches",
     "image": "images/digas_foto_02.jpg"
@@ -26,7 +26,7 @@
   {
     "id": 3,
     "name": "038 ORIGINAL",
-    "description": "Brioche, hambúrguer, queijo coalho, cebola e barbecue levemente picante.",
+    "description": "Brioche macio, hambúrguer suculento, queijo coalho grelhado e cebola dourada, com um toque de barbecue levemente picante e nosso molho especial da casa.",
     "price": 19.9,
     "category": "Lanches",
     "image": "images/digas_foto_03.jpg"
@@ -34,7 +34,7 @@
   {
     "id": 4,
     "name": "038 EXPLOSION",
-    "description": "Pão brioche, hambúrguer artesanal, bacon crocante, cheddar cremoso, cebola caramelizada e barbecue especial 038.",
+    "description": "Pão brioche, hambúrguer artesanal, bacon crocante, cheddar cremoso e cebola caramelizada. Uma combinação marcante com barbecue especial 038 e nosso molho especial da casa.",
     "price": 21.9,
     "category": "Lanches",
     "image": "images/038_explosion.webp"
@@ -42,7 +42,7 @@
   {
     "id": 37,
     "name": "038 BRUTUS",
-    "description": "Pão brioche, hambúrguer artesanal, queijo coalho grelhado, uma fatia de mussarela, presunto grelhado, alface, tomate e molho especial 038.",
+    "description": "Pão brioche, hambúrguer artesanal, queijo coalho grelhado, muçarela derretida, presunto grelhado, alface fresca e tomate, com nosso molho especial 038.",
     "price": 22.9,
     "category": "Lanches",
     "image": "images/038_brutus.webp"
@@ -50,7 +50,7 @@
   {
     "id": 25,
     "name": "038 BLACK",
-    "description": "Pão tostado, hambúrguer, muçarela, alface, tomate e molho da casa.",
+    "description": "Pão tostado, hambúrguer suculento, muçarela derretida, alface fresca e tomate, finalizados com nosso molho especial da casa.",
     "price": 14.0,
     "category": "Lanches",
     "image": "images/digas_foto_25.jpg"
@@ -58,7 +58,7 @@
   {
     "id": 26,
     "name": "038 MAGNATA",
-    "description": "Brioche, dois hambúrgueres, muçarela, bacon, cebola dourada e molho da casa.",
+    "description": "Brioche macio, dois hambúrgueres suculentos, muçarela derretida, bacon crocante e cebola dourada. Finalizado com nosso molho especial da casa.",
     "price": 24.0,
     "category": "Lanches",
     "image": "images/digas_foto_26.jpg"
@@ -121,7 +121,7 @@
   },
   {
     "name": "BACON NA BRASA",
-    "description": "Pão, hambúrguer, queijo e bacon crocante.",
+    "description": "Pão macio, hambúrguer suculento, queijo derretido e bacon crocante, acompanhados do nosso molho especial da casa.",
     "price": 15.9,
     "category": "Lanches",
     "image": "images/digas_foto_34.jpg",
@@ -129,7 +129,7 @@
   },
   {
     "name": "BACON EGG",
-    "description": "Pão, hambúrguer, queijo, bacon e ovo.",
+    "description": "Pão macio, hambúrguer suculento, queijo derretido, bacon crocante e ovo preparado na chapa, com nosso molho especial da casa.",
     "price": 18.9,
     "category": "Lanches",
     "image": "images/digas_foto_35.jpg",
@@ -137,7 +137,7 @@
   },
   {
     "name": "FRANGO NA BRASA",
-    "description": "Pão, frango desfiado temperado, queijo e molho da casa.",
+    "description": "Pão macio, frango desfiado e bem temperado, queijo derretido e nosso molho especial da casa.",
     "price": 14.9,
     "category": "Lanches",
     "image": "images/digas_foto_36.jpg",
@@ -202,7 +202,7 @@
   {
     "id": 38,
     "name": "038 CREMOSÃO",
-    "description": "Pão brioche, frango desfiado temperado, cream cheese, muçarela, milho, batata palha e molho especial 038.",
+    "description": "Pão brioche, frango desfiado e temperado, cream cheese cremoso, muçarela derretida, milho e batata palha crocante, com nosso molho especial 038.",
     "price": 17.9,
     "category": "Lanches",
     "image": "images/038_cremosao_foto.png"
@@ -210,7 +210,7 @@
   {
     "id": 39,
     "name": "038 CALABRESA",
-    "description": "Pão brioche, hambúrguer artesanal, calabresa acebolada, muçarela, alface, tomate, milho, batata palha e barbecue especial 038.",
+    "description": "Pão brioche, hambúrguer artesanal, calabresa acebolada, muçarela derretida, alface fresca, tomate, milho e batata palha crocante, com barbecue especial 038 e nosso molho da casa.",
     "price": 18.9,
     "category": "Lanches",
     "image": "images/038_calabresa_foto.png"
