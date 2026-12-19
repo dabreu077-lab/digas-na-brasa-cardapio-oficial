@@ -3,7 +3,7 @@
     "id": 0,
     "name": "038 SIGNATURE",
     "description": "Brioche, costela desfiada, queijo coalho, cebola dourada e maionese de alho assado.",
-    "price": 26.9,
+    "price": 22.9,
     "category": "Lanches",
     "image": "images/digas_foto_00.jpg"
   },
@@ -11,7 +11,7 @@
     "id": 1,
     "name": "O MONSTRO 038",
     "description": "Pão brioche, hambúrguer suculento, cream cheese, ovo, bacon crocante, salsicha, calabresa, milho, batata palha e picles.",
-    "price": 24.9,
+    "price": 23.9,
     "category": "Lanches",
     "image": "images/digas_foto_01.jpg"
   },
@@ -27,7 +27,7 @@
     "id": 3,
     "name": "038 ORIGINAL",
     "description": "Brioche, hambúrguer, queijo coalho, cebola e barbecue levemente picante.",
-    "price": 22.9,
+    "price": 19.9,
     "category": "Lanches",
     "image": "images/digas_foto_03.jpg"
   },
@@ -35,7 +35,7 @@
     "id": 4,
     "name": "038 EXPLOSION",
     "description": "Pão brioche, hambúrguer artesanal, bacon crocante, cheddar cremoso, cebola caramelizada e barbecue especial 038.",
-    "price": 23.9,
+    "price": 21.9,
     "category": "Lanches",
     "image": "images/038_explosion.webp"
   },
@@ -43,7 +43,7 @@
     "id": 37,
     "name": "038 BRUTUS",
     "description": "Pão brioche, hambúrguer artesanal, queijo coalho grelhado, uma fatia de mussarela, presunto grelhado, alface, tomate e molho especial 038.",
-    "price": 24.9,
+    "price": 22.9,
     "category": "Lanches",
     "image": "images/038_brutus.webp"
   },
@@ -51,7 +51,7 @@
     "id": 25,
     "name": "038 BLACK",
     "description": "Pão tostado, hambúrguer, muçarela, alface, tomate e molho da casa.",
-    "price": 16.9,
+    "price": 14.0,
     "category": "Lanches",
     "image": "images/digas_foto_25.jpg"
   },
@@ -59,31 +59,31 @@
     "id": 26,
     "name": "038 MAGNATA",
     "description": "Brioche, dois hambúrgueres, muçarela, bacon, cebola dourada e molho da casa.",
-    "price": 28.9,
+    "price": 24.0,
     "category": "Lanches",
     "image": "images/digas_foto_26.jpg"
   },
   {
     "id": 27,
-    "name": "COMBO MONSTRO 038",
-    "description": "1 O Monstro 038 + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
-    "price": 36.9,
+    "name": "COMBO INDIVIDUAL",
+    "description": "1 unidade 038 BLACK + 1 porção de batata frita + 1 mini refrigerante.",
+    "price": 24.9,
     "category": "Combos",
     "image": "images/digas_foto_27.jpg"
   },
   {
     "id": 28,
-    "name": "COMBO SIGNATURE",
-    "description": "1 038 Signature + 1 porção de batata frita + 1 refrigerante lata. Informe o sabor nas observações.",
-    "price": 38.9,
+    "name": "COMBO CASAL",
+    "description": "2 unidades 038 ORIGINAL + 2 porções de batata frita + 2 mini refrigerantes.",
+    "price": 49.9,
     "category": "Combos",
     "image": "images/digas_foto_28.jpg"
   },
   {
     "id": 29,
-    "name": "COMBO MONSTRO EM DOBRO",
-    "description": "2 O Monstro 038 + 1 porção de batata frita + 2 refrigerantes lata. Informe os sabores nas observações.",
-    "price": 62.9,
+    "name": "COMBO FAMÍLIA",
+    "description": "4 unidades 038 BLACK + 2 porções de batata frita + 1 refrigerante de 1 litro.",
+    "price": 69.9,
     "category": "Combos",
     "image": "images/digas_foto_29.jpg"
   },
@@ -122,7 +122,7 @@
   {
     "name": "BACON NA BRASA",
     "description": "Pão, hambúrguer, queijo e bacon crocante.",
-    "price": 16.9,
+    "price": 15.9,
     "category": "Lanches",
     "image": "images/digas_foto_34.jpg",
     "id": 34
@@ -138,7 +138,7 @@
   {
     "name": "FRANGO NA BRASA",
     "description": "Pão, frango desfiado temperado, queijo e molho da casa.",
-    "price": 15.9,
+    "price": 14.9,
     "category": "Lanches",
     "image": "images/digas_foto_36.jpg",
     "id": 36
