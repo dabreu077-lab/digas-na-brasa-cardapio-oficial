@@ -38,6 +38,31 @@ border-radius:20px;
 margin:0 0 8px;
 }
 
+
+.favorite-tag{
+display:inline-block;
+background:#f5c542;
+color:#171717;
+font-size:11px;
+font-weight:900;
+letter-spacing:.4px;
+padding:6px 10px;
+border-radius:20px;
+margin:0 0 8px;
+}
+.new-tag{
+display:inline-block;
+background:#292929;
+color:#ff8a35;
+border:1px solid #ff6d00;
+font-size:11px;
+font-weight:900;
+letter-spacing:.4px;
+padding:6px 10px;
+border-radius:20px;
+margin:0 0 8px;
+}
+
 .info h3{margin:0 0 8px}
 .info p{color:#bbb;font-size:14px;min-height:38px}
 .price{color:#ff6d00;font-weight:bold;font-size:22px;margin-top:12px}
@@ -206,7 +231,7 @@ function render(){
  <article class="card">
  <img src="${p.image}" alt="${p.name}" loading="lazy">
  <div class="info">
- <h3>${p.name}</h3>${p.name==="038 SUPREMO"?'<span class="best-seller">🔥 MAIS VENDIDO</span>':""}<p>${p.description}</p>
+ <h3>${p.name}</h3>${p.name==="038 SUPREMO"?'<span class="best-seller">🔥 MAIS VENDIDO</span>':p.name==="038 CREMOSÃO"?'<span class="favorite-tag">⭐ QUERIDINHO DA CASA</span>':p.name==="038 CALABRESA"?'<span class="new-tag">🆕 NOVIDADE 038</span>':""}<p>${p.description}</p>
  <div class="price">${money(p.price)}</div>
  <button class="add" onclick="add(${p.id})">ADICIONAR AO PEDIDO</button>
  ${cart[p.id]?`<div style="display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0"><button type="button" onclick="removeOne(${p.id})" style="width:42px;height:42px;padding:0;font-size:24px;background:#333;color:white;border:1px solid #ff6d00;border-radius:8px">−</button><strong style="font-size:18px"> ${cart[p.id]} </strong><button type="button" onclick="add(${p.id})" style="width:42px;height:42px;padding:0;font-size:24px;background:#ff6d00;color:#111;border:0;border-radius:8px">+</button></div>`:""}
