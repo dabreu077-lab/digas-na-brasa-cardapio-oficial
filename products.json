@@ -198,5 +198,21 @@
     "price": 7.5,
     "category": "Bebidas",
     "image": "images/digas_foto_24.jpg"
+  },
+  {
+    "id": 38,
+    "name": "038 CREMOSÃO",
+    "description": "Pão brioche, frango desfiado temperado, cream cheese, muçarela, milho, batata palha e molho especial 038.",
+    "price": 17.9,
+    "category": "Lanches",
+    "image": "images/038_cremosao_foto.png"
+  },
+  {
+    "id": 39,
+    "name": "038 CALABRESA",
+    "description": "Pão brioche, hambúrguer artesanal, calabresa acebolada, muçarela, alface, tomate, milho, batata palha e barbecue especial 038.",
+    "price": 18.9,
+    "category": "Lanches",
+    "image": "images/038_calabresa_foto.png"
   }
 ]
