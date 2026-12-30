@@ -23,7 +23,7 @@ main{max-width:1100px;margin:auto;padding:15px}
 .categories button.active{background:#ff6d00;color:#111;border-color:#ff6d00}
 .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:15px}
 .card{background:#1e1e1e;border-radius:15px;overflow:hidden;border:1px solid #333}
-.card img{width:100%;height:180px;object-fit:contain;background:#292929}
+.card img{width:100%;height:180px;object-fit:cover;background:#292929}
 .info{padding:14px}
 
 .best-seller{
@@ -89,7 +89,7 @@ font-weight:normal;margin:12px 0}
 .checkout-box .summary{background:#252525;padding:14px;
 border-radius:10px;margin:16px 0;line-height:1.9}
 .checkout-box .grand{color:#ff6d00;font-size:21px;font-weight:bold}
-.checkout-box .actions{display:flex;gap:10px;margin-top:16px}
+.checkout-box .actions{display:flex;gap:10px;margin-top:16px;position:sticky;bottom:0;background:#191919;padding:12px 0 4px;z-index:2}
 .checkout-box .actions button{flex:1;padding:14px;border:0;
 border-radius:8px;font-weight:bold}
 .checkout-box .send{background:#ff6d00;color:#111}
@@ -134,9 +134,9 @@ border-radius:8px;font-weight:bold}
   <div><strong>TERÇA A DOMINGO:</strong> 18h às 01h</div>
   <small>Delivery e retirada durante o funcionamento.</small>
 </div>
-</header>
+<div id="statusLoja" style="margin-top:10px;font-weight:bold"></div></header>
 <main>
-<h2>Nosso cardápio</h2>
+<h2>Nosso cardápio</h2><input id="busca" type="search" placeholder="Buscar lanche, combo, bebida..." style="width:100%;padding:12px;border-radius:10px;border:1px solid #444;background:#191919;color:#fff;margin:10px 0;box-sizing:border-box">
 <div class="categories" id="categories"></div>
 <div class="products" id="products">Carregando cardápio...</div>
 </main>
@@ -156,7 +156,7 @@ border-radius:8px;font-weight:bold}
   <input id="dcTelefone" type="tel" inputmode="tel" placeholder="DDD + número" autocomplete="tel">
 
   <label>Forma de recebimento</label>
-  <select id="dcEntrega">
+  <select id="dcEntrega"><option value="-1" selected disabled>Selecione seu bairro / retirada</option>
    <option value="0">Outros bairros (exceto Mirantes, Cidade Nova e Café no Buli) — R$ 3,00</option>
    <option value="1">Mirantes — entrega R$ 5,00</option>
    <option value="2">Cidade Nova — entrega R$ 5,00</option>
@@ -210,7 +210,7 @@ border-radius:8px;font-weight:bold}
 </div>
 
 <script>
-let products=[],cart={},category="Todos";
+let products=[],cart={},category="Todos",searchTerm="";
 const CART_STORAGE_KEY = "038_na_brasa_cart_v1";
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 
@@ -255,7 +255,7 @@ function filter(c,b){
  b.classList.add("active");render();
 }
 function render(){
- let list=products.filter(p=>category==="Todos"||p.category===category);
+ let list=products.filter(p=>(category==="Todos"||p.category===category)&&(p.name+" "+p.description).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").includes(searchTerm));
  document.getElementById("products").innerHTML=list.map(p=>`
  <article class="card">
  <img src="${p.image}" alt="${p.name}" loading="lazy">
@@ -282,7 +282,7 @@ function removeOne(id){
 function update(){
  let qty=Object.values(cart).reduce((a,b)=>a+b,0);
  let total=products.reduce((a,p)=>a+p.price*(cart[p.id]||0),0);
- document.getElementById("total").textContent=`${qty} itens • ${money(total)}`;
+ document.getElementById("total").textContent=`${qty} ${qty===1?"item":"itens"} • ${money(total)}`;
 }
 
 // Configure localmente a chave Pix CPF da loja.
@@ -313,7 +313,7 @@ function fecharCheckout(){
 }
 function taxaCheckout(){
  const modo=Number(document.getElementById("dcEntrega").value);
- return modo===4?0:(modo===0?3:5);
+ return modo<0?0:(modo===4?0:(modo===0?3:5));
 }
 function subtotalCheckout(){
  return products.reduce((a,p)=>a+p.price*(cart[p.id]||0),0);
@@ -371,7 +371,7 @@ function enviarCheckout(){
  const taxa=taxaCheckout();
  const total=subtotal+taxa;
 
- if(!nome){alert("Informe seu nome.");document.getElementById("dcNome").focus();return}
+ if(modo<0){alert("Selecione seu bairro ou retirada na loja.");document.getElementById("dcEntrega").focus();return} if(!nome){alert("Informe seu nome.");document.getElementById("dcNome").focus();return}
  if(modo!==4&&!endereco){
   alert("Informe seu endereço completo.");
   document.getElementById("dcEndereco").focus();return;
@@ -427,5 +427,5 @@ document.getElementById("digasCheckout").addEventListener("click",e=>{
 
 init().catch(()=>document.getElementById("products").textContent="Erro ao carregar o cardápio.");
 </script>
-</body>
+<script>(function(){function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}var b=document.getElementById("busca");if(b)b.addEventListener("input",function(){searchTerm=norm(this.value.trim());render();});function status(){var now=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));var d=now.getDay(),h=now.getHours();var aberto=(h>=18&&d!==1)||(h<1&&d!==2);var el=document.getElementById("statusLoja");if(el){el.textContent=aberto?"🟢 Estamos abertos agora — peça pelo cardápio!":"🔴 Estamos fechados agora — abrimos às 18h (segunda-feira fechado).";el.style.color=aberto?"#7CFC00":"#ff8080";}}status();setInterval(status,60000);})();</script></body>
 </html>
