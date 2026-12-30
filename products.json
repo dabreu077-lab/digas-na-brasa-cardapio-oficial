@@ -169,9 +169,9 @@
   },
   {
     "id": 21,
-    "name": "REFRIGERANTE 2 LITROS",
-    "description": "Consulte os sabores disponíveis.",
-    "price": 17.9,
+    "name": "GUARANÁ 1 LITRO",
+    "description": "Guaraná 1 litro.",
+    "price": 8,
     "category": "Bebidas",
     "image": "images/digas_foto_21.jpg"
   },

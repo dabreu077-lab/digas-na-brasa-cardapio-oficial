@@ -255,7 +255,7 @@ function filter(c,b){
  b.classList.add("active");render();
 }
 function render(){
- let list=products.filter(p=>(category==="Todos"||p.category===category)&&(p.name+" "+p.description).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").includes(searchTerm));
+ let list=products.filter(p=>(category==="Todos"||p.category===category)&&(p.name+" "+p.description).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").includes(searchTerm));const ordem038={Lanches:0,Combos:1,Adicionais:2,Acompanhamentos:3,Bebidas:4};list.sort((a,b)=>(ordem038[a.category]??9)-(ordem038[b.category]??9));
  document.getElementById("products").innerHTML=list.map(p=>`
  <article class="card">
  <img src="${p.image}" alt="${p.name}" loading="lazy">
@@ -371,7 +371,7 @@ function enviarCheckout(){
  const taxa=taxaCheckout();
  const total=subtotal+taxa;
 
- if(modo<0){alert("Selecione seu bairro ou retirada na loja.");document.getElementById("dcEntrega").focus();return} if(!nome){alert("Informe seu nome.");document.getElementById("dcNome").focus();return}
+ if(selected.some(p=>p.category==="Adicionais")&&!obs){alert("Informe em Observações para qual lanche vai o adicional.");document.getElementById("dcObs").focus();return} if(modo<0){alert("Selecione seu bairro ou retirada na loja.");document.getElementById("dcEntrega").focus();return} if(!nome){alert("Informe seu nome.");document.getElementById("dcNome").focus();return}
  if(modo!==4&&!endereco){
   alert("Informe seu endereço completo.");
   document.getElementById("dcEndereco").focus();return;
